@@ -1,0 +1,11 @@
+aiomysql
+phonenumbers
+Telethon
+bcrypt
+python-dotenv
+setuptools
+SQLAlchemy
+python-multipart
+databases
+sqlmodel
+apscheduler
